@@ -6,9 +6,14 @@ if not exist ".venv\Scripts\python.exe" (
   py -3.12 -m venv .venv
   if errorlevel 1 goto failed
 )
-if not exist ".venv\Scripts\uvicorn.exe" (
+".venv\Scripts\python.exe" -c "import fastapi, uvicorn, pydantic, httpx, openpyxl, defusedxml, xlsxwriter, pypdf" 2>nul
+if errorlevel 1 (
   ".venv\Scripts\python.exe" -m pip install -r requirements.txt
-  if errorlevel 1 goto failed
+  if errorlevel 1 (
+    echo Retrying the pinned requirements from official PyPI for this install only...
+    ".venv\Scripts\python.exe" -m pip install --index-url https://pypi.org/simple -r requirements.txt
+    if errorlevel 1 goto failed
+  )
 )
 if not exist "frontend\dist\index.html" (
   pushd frontend

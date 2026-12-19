@@ -41,6 +41,8 @@ npm run build --prefix frontend
 python -m threadline serve --open
 ```
 
+若镜像源暂缺锁定版本，可在安装命令后加 `--index-url https://pypi.org/simple`。`start.cmd` 在首次依赖安装失败时，会自动使用官方 PyPI 重试一次，不改全局设置。
+
 在浏览器打开 [127.0.0.1:8765](http://127.0.0.1:8765)。按 Ctrl+C 停止。更新前端源文件后重新执行构建命令。前端和后端同源，字体随构建产物提供。
 
 只处理文件可以跳过 Node 和浏览器。命令行默认导出英文，新文件名须以 `.zip` 结尾，已有文件不会被覆盖。

@@ -21,6 +21,8 @@ npm run build --prefix frontend
 python -m threadline serve --open
 ```
 
+If a package mirror is missing a pinned release, append `--index-url https://pypi.org/simple` to the install command. On setup failure, `start.cmd` retries once using PyPI for that installation only.
+
 Open [the workbench](http://127.0.0.1:8765) and select **EN**. The built-in synthetic example has eight lines and 35 SKUs. Four lines have one eligible catalog row, two need clarification and two have conflicting fields. Use the arrow keys to move between lines. **Sources** shows the original wording. **Agent trace** shows which rows the policy checked. **Questions** opens a draft. Nothing is sent.
 
 For just the ZIP file, skip the frontend and use the CLI with a fresh output path.
