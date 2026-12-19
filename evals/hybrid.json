@@ -1,0 +1,51 @@
+{
+  "dataset": "cases.csv",
+  "scope": "Synthetic regression fixtures, not customer accuracy",
+  "engine": "hybrid",
+  "catalog_size": 35,
+  "cases": 70,
+  "expected": {
+    "match": 35,
+    "clarify": 18,
+    "conflict": 12,
+    "unlisted": 5
+  },
+  "retrieval_on_unique_positives": {
+    "raw_bm25": {
+      "n": 35,
+      "top1": 33,
+      "top3": 35,
+      "mrr": 0.9667
+    },
+    "field_bm25": {
+      "n": 35,
+      "top1": 35,
+      "top3": 35,
+      "mrr": 1.0
+    },
+    "minilm": {
+      "n": 35,
+      "top1": 10,
+      "top3": 18,
+      "mrr": 0.4637
+    },
+    "rrf": {
+      "n": 35,
+      "top1": 23,
+      "top3": 29,
+      "mrr": 0.7679
+    }
+  },
+  "decisions": {
+    "proposed": 35,
+    "correct_proposals": 35,
+    "unsafe_accepts": 0,
+    "wrong_sku": 0,
+    "missed_matches": 0,
+    "correct": 70,
+    "precision": 1.0,
+    "recall": 1.0,
+    "accuracy": 1.0
+  },
+  "misses": []
+}

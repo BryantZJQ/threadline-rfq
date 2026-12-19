@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+    <title>RFQ-2419 · Synthetic sample | Fastener RFQ review</title>
+    <style>
+    *{box-sizing:border-box}body{margin:0;background:#f1f5fa;color:#1a2a40;font:15px/1.55 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:46px 24px}
+    header{border-top:5px solid #2855ce;padding:24px 0}h1{margin:8px 0;line-height:1.16}p{margin:8px 0}small,.no{font:13px ui-monospace,Consolas,monospace;color:#4c627e}
+    details{background:white;border:1px solid #d6e1ec;border-radius:10px;margin:12px 0;break-inside:avoid;overflow-wrap:anywhere}
+    summary{cursor:pointer;display:grid;grid-template-columns:38px 1fr 100px 128px;align-items:center;gap:12px;padding:18px}
+    em{font-style:normal;font-weight:600;padding:4px 9px;border-radius:6px;text-align:center}.body{padding:0 18px 18px 68px}
+    ul{padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;list-style:none}
+    li{background:#f4f7fc;padding:12px;border-radius:6px;font-size:14px}li small{display:block;margin-top:5px}li div{color:#536982;font-size:13px}
+    blockquote{border-left:3px solid #2a57c9;margin:16px 0 0;padding-left:13px;color:#224aab}
+    @media(max-width:620px){main{padding:18px 12px}.body{padding:0 15px 15px}summary{grid-template-columns:1fr 3fr;padding:14px;font-size:14px}}
+    @media print{body{background:white;font-size:10pt}main{padding:0}details{border-radius:0}}
+    </style></head><body><main><header><small>THREADLINE / RFQ-2419 · Synthetic sample</small><h1>Fastener RFQ review</h1><p>Compare buyer text with up to three catalog candidates per line. Open questions appear below each item.</p><strong>8 lines, 4 open questions. Matching covers stated fields only. Substitutions, stock and price require separate confirmation.</strong>
+    </header><details open><summary><span class="no">01</span><strong>Socket head cap screw M6 × 20 ISO 4762</strong>
+            <span>500 pcs</span><em style="color:#90520D;background:#FFF1D7">Clarify</em></summary>
+            <div class="body"><small>rfq.csv · 2</small><p>The request omits the material or grade. Catalog options include A2-70, A4-70.</p><ul><li><b>SC-0620-A2</b> <small>catalog.csv · 2 · Stated fields agree</small>
+                <p>内六角圆柱头螺钉 M6×20 A2-70 ISO 4762</p><div>material or grade · unspecified / A2-70</div></li><li><b>SC-0620-A4</b> <small>catalog.csv · 3 · Stated fields agree</small>
+                <p>内六角圆柱头螺钉 M6×20 A4-70 ISO 4762</p><div>material or grade · unspecified / A4-70</div></li><li><b>SC-0616-A2</b> <small>catalog.csv · 5 · For comparison only</small>
+                <p>内六角圆柱头螺钉 M6×16 A2-70 ISO 4762</p><div>length · 20 mm / 16 mm<br>material or grade · unspecified / A2-70</div></li></ul><blockquote>Line 01 — Could you confirm the requested material or grade? The catalog lists A2-70 and A4-70.</blockquote></div></details><details open><summary><span class="no">02</span><strong>Hex bolt M10 × 40 DIN 933 class 8.8 zinc plated</strong>
+            <span>1200 pcs</span><em style="color:#116A51;background:#E1F5EE">Aligned</em></summary>
+            <div class="body"><small>rfq.csv · 3</small><p>HX-1040-88 · One catalog row agrees with the checked fields.</p><ul><li><b>HX-1040-88</b> <small>catalog.csv · 17 · Stated fields agree</small>
+                <p>外六角全牙螺栓 M10×40 8.8级 镀锌 DIN 933</p><div>thread coverage · unspecified / full</div></li><li><b>HX-1045-88</b> <small>catalog.csv · 18 · For comparison only</small>
+                <p>外六角全牙螺栓 M10×45 8.8级 镀锌 DIN 933</p><div>length · 40 mm / 45 mm<br>thread coverage · unspecified / full</div></li><li><b>HX-1050-10</b> <small>catalog.csv · 19 · For comparison only</small>
+                <p>外六角半牙螺栓 M10×50 10.9级 发黑 DIN 931</p><div>length · 40 mm / 50 mm<br>material or grade · 8.8 / 10.9<br>standard · DIN 933 / DIN 931<br>finish · Zn / black oxide<br>thread coverage · unspecified / partial</div></li></ul></div></details><details open><summary><span class="no">03</span><strong>Socket head cap screw M8 × 35 DIN 912 12.9</strong>
+            <span>300 pcs</span><em style="color:#B3343F;background:#FDE9ED">Conflict</em></summary>
+            <div class="body"><small>rfq.csv · 4</small><p>The requested length is 35 mm. The leading candidate lists 30 mm.</p><ul><li><b>SC-0830-12</b> <small>catalog.csv · 7 · For comparison only</small>
+                <p>内六角圆柱头螺钉 M8×30 12.9级 DIN 912</p><div>length · 35 mm / 30 mm</div></li><li><b>SC-0825-12</b> <small>catalog.csv · 6 · For comparison only</small>
+                <p>内六角圆柱头螺钉 M8×25 12.9级 DIN 912</p><div>length · 35 mm / 25 mm</div></li><li><b>SC-0830-A2</b> <small>catalog.csv · 8 · For comparison only</small>
+                <p>内六角圆柱头螺钉 M8×30 A2-70 ISO 4762</p><div>length · 35 mm / 30 mm<br>material or grade · 12.9 / A2-70<br>standard · DIN 912 / ISO 4762</div></li></ul><blockquote>Line 03 — We found no exact catalog entry. Could you confirm the length (35 mm) or share a part number?</blockquote></div></details><details open><summary><span class="no">04</span><strong>Countersunk socket screw M5 × 16 A2-70 ISO 10642</strong>
+            <span>800 pcs</span><em style="color:#116A51;background:#E1F5EE">Aligned</em></summary>
+            <div class="body"><small>rfq.csv · 5</small><p>CS-0516-A2 · One catalog row agrees with the checked fields.</p><ul><li><b>CS-0516-A2</b> <small>catalog.csv · 23 · Stated fields agree</small>
+                <p>内六角沉头螺钉 M5×16 A2-70 ISO 10642</p><div></div></li><li><b>CS-0520-A2</b> <small>catalog.csv · 24 · For comparison only</small>
+                <p>内六角沉头螺钉 M5×20 A2-70 ISO 10642</p><div>length · 16 mm / 20 mm</div></li><li><b>CS-0620-A2</b> <small>catalog.csv · 25 · For comparison only</small>
+                <p>内六角沉头螺钉 M6×20 A2-70 ISO 10642</p><div>nominal diameter · M5 / M6<br>length · 16 mm / 20 mm</div></li></ul></div></details><details open><summary><span class="no">05</span><strong>Hex nut M8 DIN 934</strong>
+            <span>2500 pcs</span><em style="color:#90520D;background:#FFF1D7">Clarify</em></summary>
+            <div class="body"><small>rfq.csv · 6</small><p>The request omits the material or grade. Catalog options include A2-70, A4-70.</p><ul><li><b>NT-08-A2</b> <small>catalog.csv · 28 · Stated fields agree</small>
+                <p>六角螺母 M8 A2-70 DIN 934</p><div>material or grade · unspecified / A2-70</div></li><li><b>NT-08-A4</b> <small>catalog.csv · 29 · Stated fields agree</small>
+                <p>六角螺母 M8 A4-70 DIN 934</p><div>material or grade · unspecified / A4-70</div></li><li><b>NT-10-8</b> <small>catalog.csv · 30 · For comparison only</small>
+                <p>六角螺母 M10 8级 镀锌 DIN 934</p><div>nominal diameter · M8 / M10<br>material or grade · unspecified / 8<br>finish · unspecified / Zn</div></li></ul><blockquote>Line 05 — Could you confirm the requested material or grade? The catalog lists A2-70 and A4-70.</blockquote></div></details><details open><summary><span class="no">06</span><strong>Flat washer M8 A2 DIN 125</strong>
+            <span>2500 pcs</span><em style="color:#116A51;background:#E1F5EE">Aligned</em></summary>
+            <div class="body"><small>rfq.csv · 7</small><p>FW-08-A2 · One catalog row agrees with the checked fields.</p><ul><li><b>FW-08-A2</b> <small>catalog.csv · 33 · Stated fields agree</small>
+                <p>平垫圈 M8 A2 DIN 125</p><div></div></li><li><b>FW-08-A4</b> <small>catalog.csv · 34 · For comparison only</small>
+                <p>平垫圈 M8 A4 DIN 125</p><div>material or grade · A2 / A4</div></li><li><b>FW-06-A2</b> <small>catalog.csv · 32 · For comparison only</small>
+                <p>平垫圈 M6 A2 DIN 125</p><div>nominal diameter · M8 / M6</div></li></ul></div></details><details open><summary><span class="no">07</span><strong>Button head screw M5 × 16 A2-70 ISO 7380-1</strong>
+            <span>600 pcs</span><em style="color:#116A51;background:#E1F5EE">Aligned</em></summary>
+            <div class="body"><small>rfq.csv · 8</small><p>BT-0516-A2 · One catalog row agrees with the checked fields.</p><ul><li><b>BT-0516-A2</b> <small>catalog.csv · 26 · Stated fields agree</small>
+                <p>内六角圆头螺钉 M5×16 A2-70 ISO 7380-1</p><div></div></li><li><b>BT-0620-A2</b> <small>catalog.csv · 27 · For comparison only</small>
+                <p>内六角圆头螺钉 M6×20 A2-70 ISO 7380-1</p><div>nominal diameter · M5 / M6<br>length · 16 mm / 20 mm</div></li></ul></div></details><details open><summary><span class="no">08</span><strong>Socket cap screw M6 × 25 A4-70 ISO 4762</strong>
+            <span>400 pcs</span><em style="color:#B3343F;background:#FDE9ED">Conflict</em></summary>
+            <div class="body"><small>rfq.csv · 9</small><p>The requested material or grade is A4-70. The leading candidate lists A2-70.</p><ul><li><b>SC-0625-A2</b> <small>catalog.csv · 4 · For comparison only</small>
+                <p>内六角圆柱头螺钉 M6×25 A2-70 ISO 4762</p><div>material or grade · A4-70 / A2-70</div></li><li><b>SC-0620-A4</b> <small>catalog.csv · 3 · For comparison only</small>
+                <p>内六角圆柱头螺钉 M6×20 A4-70 ISO 4762</p><div>length · 25 mm / 20 mm</div></li><li><b>SC-0620-A2</b> <small>catalog.csv · 2 · For comparison only</small>
+                <p>内六角圆柱头螺钉 M6×20 A2-70 ISO 4762</p><div>length · 25 mm / 20 mm<br>material or grade · A4-70 / A2-70</div></li></ul><blockquote>Line 08 — We found no exact catalog entry. Could you confirm the material or grade (A4-70) or share a part number?</blockquote></div></details></main></body></html>

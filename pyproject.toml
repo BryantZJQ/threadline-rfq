@@ -1,0 +1,22 @@
+[project]
+name = "threadline-rfq"
+version = "0.1.0"
+requires-python = ">=3.12"
+description = "Local, evidence-backed matching of bilingual fastener RFQs to supplier catalogs"
+dynamic = ["dependencies"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = [".venv", ".models", ".local", "frontend"]
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","UP","B","SIM","RUF100"]
+
+[tool.ruff.lint.per-file-ignores]
+"threadline/api.py" = ["B008"]

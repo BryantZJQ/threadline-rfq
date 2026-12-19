@@ -1,0 +1,475 @@
+.catalogQuery {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.catalogQuery .searchBox {
+  border: 1px solid var(--steel);
+  border-radius: 8px;
+  padding: 3px 10px;
+  min-width: 155px;
+}
+.searchReport {
+  color: var(--blue);
+  font-size: 13px;
+  background: var(--ice);
+  border-radius: 6px;
+  padding: 10px;
+  margin-top: 10px;
+}
+.searchReport p {
+  color: var(--orange);
+}
+dialog {
+  color: var(--ink);
+  border: 0;
+  border-radius: 16px;
+  padding: 0;
+  width: min(540px, 93vw);
+  max-width: none;
+  max-height: 92dvh;
+  background: white;
+  box-shadow: 0 24px 90px #0e274340;
+  overflow: hidden;
+}
+dialog::backdrop {
+  background: rgba(15, 29, 49, 0.38);
+  backdrop-filter: blur(3px);
+}
+dialog.wide {
+  width: min(660px, 94vw);
+}
+.modalBox {
+  max-height: 92dvh;
+  display: flex;
+  flex-direction: column;
+}
+.modalBox > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 21px 15px 25px;
+  border-bottom: 1px solid var(--line);
+}
+.modalBox > header h2 {
+  font-weight: 600;
+  font-size: 18px;
+}
+.modalContent {
+  overflow: auto;
+  padding: 21px 25px 24px;
+  line-height: 1.6;
+}
+.modalContent h3,
+.inputLabel {
+  font-weight: 600;
+  font-size: 14px;
+}
+.flexLine {
+  justify-content: space-between;
+  gap: 10px;
+}
+.modalActions {
+  justify-content: end;
+  gap: 10px;
+  margin-top: 19px;
+}
+.modalActions > span {
+  font-size: 13px;
+  color: var(--ok);
+}
+.muted {
+  color: var(--sub);
+  font-size: 13px;
+}
+.alert {
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #fff1ee;
+  color: var(--red);
+  padding: 10px 12px;
+  margin: 10px 0;
+  font-size: 13px;
+}
+.globalError {
+  margin-top: 16px;
+}
+.globalError .link {
+  margin-left: auto;
+}
+.input,
+.modalBox textarea {
+  display: block;
+  border: 1px solid #cfd9e7;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px #1e3a6310;
+  padding: 10px 12px;
+  width: 100%;
+  margin: 8px 0 0;
+  resize: vertical;
+  min-height: 40px;
+}
+.input::placeholder,
+textarea::placeholder {
+  color: #7387a0;
+  font-size: 13px;
+}
+.modalBox textarea {
+  min-height: 88px;
+}
+.modalBox .letter {
+  height: min(43dvh, 380px);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.modalBox fieldset {
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  border: 0;
+}
+.importForm .flexLine:not(:first-child) {
+  margin-top: 18px;
+}
+.importForm .muted {
+  margin-top: 7px;
+  font-size: 12px;
+}
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  color: var(--sub);
+}
+.choice input {
+  margin: 0;
+  accent-color: var(--blue);
+  width: 14px;
+  height: 14px;
+}
+.seg {
+  background: #eef2f7;
+  border-radius: 8px;
+  padding: 3px;
+  display: inline-flex;
+  gap: 3px;
+}
+.seg button {
+  min-height: 26px;
+  font-size: 12px;
+  border-radius: 6px;
+  padding: 0 10px;
+  color: var(--sub);
+}
+.seg button.selected {
+  background: white;
+  box-shadow: 0 1px 3px #192f531f;
+  color: var(--blue);
+  font-weight: 500;
+}
+.dropZone,
+.selectedFile,
+.previewSummary {
+  margin-top: 9px;
+  border: 1px dashed #c1d1ea;
+  background: #f6f9ff;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  font-size: 13px;
+  padding: 18px 12px;
+  cursor: pointer;
+}
+.dropZone:hover,
+.dropZone.active {
+  border-color: var(--blue);
+  background: var(--ice);
+}
+.dropZone input[type="file"] {
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.dropZone svg {
+  color: var(--blue);
+}
+.dropZone p {
+  color: var(--sub);
+  font-size: 12px;
+}
+.dropZone strong {
+  word-break: break-all;
+}
+.selectedFile,
+.previewSummary {
+  border: 1px solid #dce6f6;
+  padding: 12px;
+  color: var(--blue);
+  justify-content: flex-start;
+  cursor: default;
+}
+.templates {
+  margin: 15px 0 5px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--sub);
+  font-size: 13px;
+}
+.previewSummary {
+  margin: 0 0 14px;
+}
+.previewTable {
+  margin: 8px 0 18px;
+  max-height: 30dvh;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.previewTable > div,
+.catRows > div {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 9px 11px;
+  font-size: 13px;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.previewTable strong {
+  white-space: nowrap;
+  margin-left: auto;
+}
+.previewTable > div:last-child,
+.catRows > div:last-child {
+  border-bottom: 0;
+}
+.catRows {
+  margin-top: 13px;
+}
+.catRows > div {
+  padding: 10px 0;
+  display: grid;
+  grid-template-columns: 34px 122px 1fr;
+}
+.catRows .mono:first-child {
+  color: var(--muted);
+}
+.catRows > div.muted {
+  display: block;
+  text-align: center;
+}
+.searchBox.small {
+  max-width: 270px;
+  border: 1px solid var(--steel);
+  border-radius: 6px;
+  padding: 0 10px;
+  font-size: 13px;
+}
+.modalPager {
+  justify-content: center;
+  margin-top: 19px;
+  gap: 13px;
+}
+.historyItem {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.historyItem > span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.historyLink {
+  display: block;
+  text-align: left;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.historyLink small {
+  display: block;
+  color: var(--sub);
+  margin-top: 3px;
+}
+.historyLink span {
+  font-size: 11px;
+  color: var(--blue);
+  padding: 2px 6px;
+  margin-left: 10px;
+  border-radius: 4px;
+  background: var(--ice);
+}
+.button.danger {
+  color: white;
+  background: var(--red);
+  border-color: var(--red);
+}
+.button.danger:not(:disabled):hover {
+  color: white;
+  background: #95252f;
+  border-color: #95252f;
+}
+.exportOptions {
+  display: grid;
+  gap: 9px;
+  margin: 16px 0;
+}
+.exportOptions button {
+  width: 100%;
+  border: 1px solid var(--steel);
+  justify-content: start;
+  padding: 14px 16px;
+  gap: 15px;
+  border-radius: 9px;
+  text-align: left;
+}
+.exportOptions button.chosen {
+  background: #f2f6ff;
+  border-color: #7898ed;
+  color: var(--blue);
+}
+.exportOptions button span {
+  flex: 1;
+}
+.exportOptions small {
+  display: block;
+  font-size: 12px;
+  margin-top: 2px;
+  color: var(--sub);
+}
+.askContext {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+  overflow-wrap: anywhere;
+  font-weight: 500;
+}
+.askContext .mono {
+  font-size: 12px;
+  margin-right: 5px;
+  color: var(--blue);
+}
+.prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 15px 0;
+}
+.prompts button {
+  border: 1px solid #cfddf4;
+  background: #f6f9ff;
+  border-radius: 7px;
+  padding: 6px 9px;
+  font-size: 12px;
+  color: #214aab;
+}
+.userQuestion {
+  margin-left: auto;
+  width: fit-content;
+  max-width: 92%;
+  padding: 9px 13px;
+  background: var(--ice);
+  color: #244ca9;
+  border-radius: 9px 9px 2px 9px;
+  overflow-wrap: anywhere;
+}
+.conversation .loading {
+  padding: 16px 0;
+}
+.answer {
+  margin-top: 12px;
+}
+.answerTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--blue);
+  font-weight: 500;
+  margin-bottom: 9px;
+}
+.answer sup {
+  color: var(--blue);
+}
+.answer article {
+  border-left: 2px solid #b9cdfc;
+  margin-top: 10px;
+  padding-left: 12px;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.answer article small {
+  color: var(--muted);
+}
+.askForm {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0;
+  align-items: stretch;
+}
+.askForm .input {
+  margin: 0;
+}
+.infoIntro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--blue);
+}
+.infoIntro small {
+  margin-left: auto;
+  font-family: var(--mono);
+}
+.infoText h3 {
+  margin: 18px 0 3px;
+}
+.infoText p,
+.reviewTitle + p {
+  font-size: 13px;
+  color: var(--sub);
+  line-height: 1.75;
+}
+.reviewTitle {
+  margin-bottom: 9px;
+  overflow-wrap: anywhere;
+}
+.reviewTitle + p {
+  margin-bottom: 15px;
+}
+@media (max-width: 520px) {
+  .modalBox > header {
+    padding: 13px 15px;
+  }
+  .modalContent {
+    padding: 17px;
+  }
+  .modalContent h3,
+  .inputLabel {
+    font-size: 13px;
+  }
+  .flexLine {
+    flex-wrap: wrap;
+  }
+  .catRows > div {
+    grid-template-columns: 20px 90px 1fr;
+    font-size: 12px;
+    gap: 9px;
+  }
+  .templates {
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+  .previewTable > div {
+    font-size: 12px;
+  }
+  .searchBox.small {
+    max-width: 100%;
+  }
+}
